@@ -1,1 +1,1 @@
-Este Proyecto es un juego dinaico que combina ,el juego de mesa Quixx con una ruleta y apuesta
+Este Proyecto es un juego dinámico que combina ,el juego de mesa Quixx con una ruleta y apuesta
